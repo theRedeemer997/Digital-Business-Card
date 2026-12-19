@@ -3,7 +3,7 @@
   --primary-color: #8e8e93;
   --card-body: #000;
   --email-btn: #50535a;
-  --likedin-btn: #297fe5;
+  --linkedIn-btn: #297fe5;
   --buy-me-a-coffee-btn: #ffdd00;
   --text-color: #fff;
 }
@@ -110,7 +110,7 @@ hr {
 }
 
 .linkedIn-btn {
-  background-color: var(--likedin-btn);
+  background-color: var(--linkedIn-btn);
 }
 
 .email-btn a,
