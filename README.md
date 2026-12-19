@@ -36,7 +36,7 @@ Open `index.html` in a browser to view the file locally.
 - `profile.jpeg` — profile image
 - `README.md` — project overview and setup information
 
-## Contact
+## Screenshots
 
-- Email: [mmathew0961@gmail.com](mailto:mmathew0961@gmail.com)
-- LinkedIn: [Manu Mathew](https://www.linkedin.com/in/i-am-manumathew/)
+![Digital Business Card screenshot](<Screenshot 2026-12-20 at 1.05.54 AM.png>)
+
