@@ -36,10 +36,14 @@ a {
   font-weight: 400;
 }
 
-button {
+.btn {
   padding: 0.3125rem 1.0625rem;
   border: none;
   border-radius: 0.375rem;
+}
+
+.btn:hover {
+  opacity: 0.9;
 }
 
 .card-wrapper {
@@ -113,8 +117,8 @@ hr {
   background-color: var(--linkedIn-btn);
 }
 
-.email-btn a,
-.linkedIn-btn a {
+.email-btn,
+.linkedIn-btn {
   color: var(--text-color);
 }
 
@@ -123,11 +127,20 @@ hr {
   padding: 0 0.625rem;
 }
 
+.about-section h2,
+.interests-section h2 {
+  font-weight: 400;
+}
+
+.card-footer {
+  padding: 0.625rem 0 0.75rem;
+}
+
 .buy-me-a-coffee-btn {
   background-color: var(--buy-me-a-coffee-btn);
 }
 
-.buy-me-a-coffee-btn a {
+.buy-me-a-coffee-btn {
   color: var(--card-body);
   font-family: "Playpen Sans", sans-serif;
 }
