@@ -1,4 +1,4 @@
-# Digital Business Card
+# Digital Business Card [![Netlify Status](https://api.netlify.com/api/v1/badges/e54a42f1-6911-4266-b65d-47a13fff2192/deploy-status)](https://app.netlify.com/projects/manumathew-digital-business-card/deploys)
 
 A lightweight digital business card, built as a static HTML and CSS project. It presents professional and personal information in a compact card format and provides quick contact and social links for a polished, shareable personal profile.
 
@@ -39,4 +39,3 @@ Open `index.html` in a browser to view the file locally.
 ## Screenshots
 
 ![Digital Business Card screenshot](<Screenshot 2026-12-20 at 1.05.54 AM.png>)
-
